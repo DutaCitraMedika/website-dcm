@@ -1,0 +1,1743 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    overflow-x: hidden;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.head{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.navbar{
+    background-color:#ffffff;
+    padding: 40px 50px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-left:0px;
+    height:auto;
+    width:auto;
+}
+
+.logo-text{
+    display:flex;
+    flex-direction:column;
+    font-weight:bold;
+    font-size:16px;
+    color: #004d25;
+    line-height:1;
+}
+
+.logo img{
+    height: 40px;
+}
+
+.nav-menu {
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:#004d25;
+    font-size: 16px;
+    font-weight:bold;
+}
+
+.nav-menu a:hover{
+    color: #01ff7d;
+}
+
+.hamburger {
+  display: none;
+  margin-left: auto;
+}
+
+.content1{
+    background: linear-gradient(#004d25,#000,#004d25,#000);
+    padding: 20px 30px;
+    text-align:center;
+}
+
+@keyframes fadeUpCustom {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.content1 img{
+    width:100%;
+    max-width: 1100px;
+    height:300px;
+    border-radius: 20px;
+
+    opacity: 0;
+    animation: fadeUpCustom 1s ease forwards;
+}
+
+.content2 {
+    color:#ffffff;
+    padding: 90px 50px;
+    display:flex;
+    flex-wrap: wrap;
+    align-items:center;
+    gap: 50px;
+    max-width:1100px;
+    margin:auto;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.content2-deskripsi{
+    color: #004d25;
+    flex:2;
+}
+
+.content2-deskripsi h1{
+    font-weight:bold;
+    font-size: 32px;
+    padding-bottom: 20px;
+
+    opacity: 0;
+    animation: fadeUpCustom 1s ease forwards;
+    animation-delay: 0.2s;
+}
+
+.content2-deskripsi h3 {
+    font-weight:normal;
+    text-align:justify;
+    font-size:18px;
+
+    opacity: 0;
+    animation: fadeUpCustom 1s ease forwards;
+    animation-delay: 0.4s;    
+}
+
+.content2-image {
+    flex:1;
+    display:flex;
+    justify-content:center;
+
+    opacity: 0;
+    animation: fadeUpCustom 1s ease forwards;
+    animation-delay: 0.6s;
+}
+.content2-image img{
+    width:100%;
+    max-width:250px;
+    border-radius:10px;
+}
+
+.content3{
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.content3-h1{
+    text-align: center;
+    margin: 0;
+    background: linear-gradient(to right, #00cf64, #004d25);
+    padding: 20px 50px;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.container-h2h3{
+    width: 100%;
+    background: linear-gradient(to left, #00cf64, #004d25);
+    padding: 50px 0px; 
+}
+
+.container-h2h3 ul{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    list-style: none;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+    color:#ffffff;
+}
+
+.container-h2h3 .container-ul{
+    max-width: 1100px;
+    margin: auto;
+    padding: 0px 40px;
+}
+
+.container-h2h3 .container-ul h2{
+    margin-bottom: 20px;
+}
+
+.container-h2h3 li{
+    flex: 1;
+}
+
+.container-h2h3 h3{
+    font-weight: normal;
+    font-size: 18px;
+}
+
+.container-ul {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0px 80px;
+}
+
+.content4{
+    padding: 60px;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.content4 h1{
+    padding-top: 40px;
+    margin-bottom: 70px;
+    font-size: 36px;
+    color:#004d25;
+}
+
+.katalog-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row a{
+    flex: 1;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.row-top .card{
+    flex: 1;
+    height: 300px;
+}
+
+.row-bottom .card{
+    flex: 1;
+    height: 240px;
+}
+
+.card {
+    background: #ffffff;
+    overflow: hidden;
+    border-radius: 16px;
+    cursor: pointer;
+
+    box-shadow: 0 10px 25px  rgba(0,0,0,0.2);
+
+    transition: all 0.4s ease;
+
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s ease, filter 0.4s ease;
+}
+
+.katalog-container:hover .card{
+    transform: scale(0.9);
+    filter: blur(2px) brightness(0.7);
+    opacity: 0.6;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.katalog-container .card:hover{
+    transform: scale(1) translateY(-8px);
+    z-index: 5;
+
+    filter: blur(0) brightness(1);
+    opacity: 1;
+
+    box-shadow: 0 35px 80px rgba(0,0,0,0.35);
+}
+
+.card:hover{
+    transform: scale(1.35) translateY(-10px);
+    z-index: 5;
+
+    filter: blur(0);
+    opacity: 1;
+
+    box-shadow: 0 35px 80px rgba(0,0,0,0.35);
+}
+
+.card:hover img{
+    transform: scale(1.08);
+}
+
+.footer{
+    background-color: #004d25;
+    padding: 20px 80px;
+    font-family: 'Segoe UI', sans-serif;
+
+    color: white;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.footer-left {
+    flex: 1;
+}
+
+.footer-left h1{
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.map-box{
+    width: 100%;
+    height: 175px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.map-box iframe{
+    width: 100%;
+    height: 300px;
+    border: 0;
+    display: block;
+}
+
+.footer-left a:hover{
+    background-color: #1b5fbf;
+}
+
+.footer-right {
+    flex: 1;
+}
+
+.footer-right h2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.footer-right h3{
+    font-weight: normal;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.footer-right p{
+    font-weight: normal;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 14px;
+    line-height: 0.15;
+}
+
+.icon{
+    font-size: 14px;
+}
+
+
+.map-box{
+    background: #f5f5f5;
+    overflow: hidden;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.map-box:hover{
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.inaproc{
+    padding: 60px 80px;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.inaproc-header h1{
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #004d25;
+}
+
+.inaproc-header p{
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.2;
+    color: #004d25;
+}
+
+.inaproc-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.inaproc-card{
+    flex: 1;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background :#fff;
+    box-shadow :0 0 0 1px rgba(0,77,37,0.1);
+}
+
+.inaproc-card:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    cursor: pointer;
+}
+
+.inaproc-card img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.inaproc-card:hover img {
+    transform: scale(1.05);
+}
+
+.inaproc-card.profil{
+    flex: 1.5;
+}
+
+.inaproc-card.profil img{
+    object-fit: contain;
+}
+
+.inaproc-card:not(.profil) {
+    flex: 1.1;
+    object-fit: cover;
+    height: 100%;
+}
+
+.CTA{
+    color: #004d25;
+}
+
+.produk {
+    position: relative;
+    padding: 40px 80px;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #004d25, #000,#004d25, #000);
+    overflow: hidden;
+}
+
+.produk::before{
+    content:" ";
+    position: absolute;
+    inset: 0;
+
+    background: url('image/product-page/pattern.png');
+    background-size: 200px;
+    background-repeat: repeat;
+    background-position: center;
+
+    opacity: 0.05;
+    z-index: 0;
+}
+
+.produk > *{
+    position: relative;
+    z-index: 1;
+}
+
+.produk-header h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+.container-produk {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 30px;
+}
+
+.produk-card{
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transition: all 0.35s ease;
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 0.8s ease forwards;
+    border: 1px solid rgba(0,77,37,0.2);
+}
+
+.row a{
+    flex: 1;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.produk-card:hover {
+    transform: translateY(-8px) scale(1.08);
+    box-shadow: 0 30px 45px rgba(0,0,0,0.25);
+    cursor: pointer;
+}
+
+@keyframes fadeUp{
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.produk-card:nth-child(1) {animation-delay: 0.1s;}
+.produk-card:nth-child(2) {animation-delay: 0.1s;}
+.produk-card:nth-child(3) {animation-delay: 0.3s;}
+.produk-card:nth-child(4) {animation-delay: 0.4s;}
+.produk-card:nth-child(5) {animation-delay: 0.5s;}
+
+.produk-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.produk-card:hover img{
+    transform: scale(1.05);
+}
+
+.produk-card h3{
+    font-size: 18px;
+    font-weight: 600;
+    margin: 15px 20px 8px;
+    color: #004d25;
+}
+
+.produk-card p{
+    font-size: 14px;
+    margin: 0 20px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.produk-card:nth-child(1),
+.produk-card:nth-child(2) {
+    grid-column: span 3;
+}
+
+.produk-card:nth-child(3),
+.produk-card:nth-child(4),
+.produk-card:nth-child(5) {
+    grid-column: span 2;
+}
+
+.produk-card:nth-child(1) img,
+.produk-card:nth-child(2) img {
+    height: 260px;
+}
+
+@media (max-width: 1024px) {
+    .container-produk {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .produk-card {
+        grid-column: span 1 !important;
+    }
+
+    .produk-card img{
+        height: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+    .produk{
+        padding: 40px 20px;
+    }
+
+
+    .container-produk{
+        grid-template-columns: 1fr;
+    }
+
+    .produk-card{
+        grid-column: span 1!important;
+    }
+
+    .produk-header h1 {
+        font-size: 26px;
+    }
+}
+
+.contact-hero{
+    height: 40vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    
+    background: linear-gradient(
+        135deg,
+        #004d25,
+        #000,
+        #004d25,
+        #000
+    );
+    overflow: hidden;
+}
+
+
+
+.contact-hero::before{
+    content: " ";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(0,77,37,0.85),
+        rgba(10,195,99,0.6)
+    );
+}
+
+.contact-hero::after{
+    content: " ";
+    position: absolute;
+    inset: 0;
+    background: 
+     radial-gradient(circle at 20% 30%, rgba(255,255,255,0.05), transparent 40%),
+     radial-gradient(circle at 80% 70%, rgba(255,255,255,0.05), transparent 40%);
+    z-index: 0;
+}
+
+.contact-hero-overlay{
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    padding: 0 20px;
+}
+
+.contact-hero-overlay h1{
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 12px;
+    text-shadow: 
+        0 0 8px rgba(255,255,255,0.07),
+        0 0 20px rgba(255,255,255,0.05);
+}
+
+.contact-hero-overlay p{
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 18px;
+    color: #f1f5f9;
+    line-height: 1.5;
+}
+
+
+
+
+.contact-options{
+    padding: 40px 80px 100px;
+    background: #ffffff;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.contact-options-header{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-options-header h1{
+    font-size: 32px;
+    font-weight: 700;
+    color: #004d25;
+    margin-bottom: 12px;
+    font-family: 'Segoe UI',sans-serif;
+}
+
+.contact-options-header p{
+    font-size: 16px;
+    color: #004d25;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.5;
+    margin-bottom: 60px;
+}
+
+.contact-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+.contact-card{
+    flex: 0 0 auto;
+    width: 180px;
+    height: 180px;
+    padding: 20px 15px;
+    border-radius: 16px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+    text-decoration: none;
+    color: #ffffff;
+
+    background: linear-gradient(135deg,#004d25, #000);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+
+    position: relative;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+
+.contact-card::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: radial-gradient(circle at top left, rgba(225,225,225,0.20), transparent 50%);
+    opacity:0;
+    z-index: 0;
+}
+
+.contact-card:hover{
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+}
+
+.contact-icon{
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.contact-icon img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: none;
+    transition: transform 0.3s ease;
+}
+
+.contact-card:hover img{
+    transform: scale(1.15);
+}
+
+.contact-card h3{
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.contact-card p{
+    font-size: 12px;
+    opacity: 1;
+    line-height: 1.4;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 10px;
+}
+
+.contact-card::after{
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: -50%;
+    width: 200%;
+    height: 300%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(225,225,225,0.2),
+        transparent
+    );
+}
+
+.contact-card:hover::after{
+    top: 100%;
+}
+
+
+
+.partners{
+    padding: 50px 60px;
+    font-family: 'Segoe UI', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #004d25,
+        #000,
+        #004d25,
+        #000
+    );
+}
+
+
+/* HERO WRAPPER */
+.hero {
+    z-index: 0;
+    width: 100%;
+    height: 55vh;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    position: relative;
+}
+
+/* IMAGE */
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    display: block;
+    position: relative;
+}
+
+.hero-img {
+    transform: scale(1.1);
+    transition: transform 1s ease;
+}
+
+/* pas load */
+.hero-img.show {
+    transform: scale(1);
+}
+
+/* OVERLAY GELAP (biar teks kebaca) */
+.hero-img {
+    opacity: 0.8; 
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.6),
+        rgba(0, 0, 0, 0.1),
+        rgba(0,0,0,0.7)
+    );
+
+    z-index: 1;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.0),
+        transparent)
+}
+
+
+
+/* HERO CONTENT */
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    color: white;
+    max-width: 2000px;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* TITLE */
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    font-weight: 750;
+    text-shadow: 
+    0 4px 10px rgba(0,0,0,0.6),
+    0 8px 25px rgba(0,0,0,0.8);
+}
+
+/* DESCRIPTION */
+.hero-content p {
+    background: rgba(7, 57, 18, 0.788);
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-bottom: 90px;
+    color: #fff;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+.fade-up {
+    opacity: 0;
+    transform: translateY(60px);
+}
+
+/* AKTIF SAAT PAGE LOAD */
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 1s ease;
+}
+
+/* BUTTON */
+.btn.primary {
+    display: inline-block;
+    background: #2e7d32;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    transition: all 0.3s ease;
+}
+
+.btn.primary:hover {
+    background: #256428;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+/*Pengalaman kerja sama terpercaya*/
+.fade-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease;
+}
+
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.experience {
+    color: #0b5d1e;
+}
+
+.experience-section{
+    padding: 80px 50px;
+}
+
+.experience p {
+    color: #2e7d32;
+}
+
+.exp-right {
+    text-align: center;
+    padding: 0px 200px 40px;
+}
+
+.exp-right h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+    color: #0b5d1e;
+}
+
+.exp-right p {
+    max-width: 600px;
+    font-size: 17px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+    color: #0b5d1e;
+}
+
+.exp-right h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #0b5d1e;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.exp-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 80px;
+}
+
+.exp-list li {
+    color: #0b5d1e;
+    background: white;
+    padding: 18px;
+    border: 1px solid rgba(11, 93, 30, 0.2);
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    font-size: 15px;
+    font-weight: 500;
+    text-align: center;
+    
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* HOVER dikit biar hidup */
+.exp-list li:hover {
+    transform: translateY(-3px);
+}
+
+/* SAAT DIKLIK (POP UP) */
+.exp-list li.active {
+    transform: scale(1.05) translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    background: #e8f5e9;
+}
+
+
+
+.partners-header{
+    text-align: center;
+    margin-bottom: 40px;
+
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.partners-header h2{
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 1px;
+    margin-top: 2px;
+}
+
+.partners-header p{
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.partners-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+.partners-card {
+    width: 220px;
+    height: 200px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    transition: all 0.35s ease;
+
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.partners-card:nth-child(1){animation-delay: 0.2s;}
+.partners-card:nth-child(2){animation-delay: 0.3s;}
+.partners-card:nth-child(3){animation-delay: 0.4s;}
+.partners-card:nth-child(4){animation-delay: 0.5s;}
+
+.partners-card:hover{
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+    cursor: pointer;
+    opacity: 1;
+    z-index: 2;
+}
+
+.partners-card img{
+    width: 100%;
+    height: 65%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.partners-card:hover img{
+    transform: scale(1.04);
+}
+
+.partners-container:hover .partners-card{
+    transform: scale(0.9);
+    opacity: 0.6;
+}
+
+.partners-note{
+    margin-top: 10px;
+    text-align: center;
+
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.8s ease forwards;
+    animation-delay: 0.7s;
+}
+
+.partners-note p{
+    font-size: 16px;
+
+    color: rgb(255, 255, 255);
+    font-family: 'Segoe UI', sans-serif;
+    letter-spacing: 0.3px;
+}
+
+.partners-overlay{
+    height: 35%;
+    background: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+}
+
+.partners-overlay p{
+    font-size: 13px;
+    font-weight: 600;
+    color: #111827;
+    line-height: 1;
+}
+
+.rekam-jejak{
+    text-align: center;
+    padding: 120px 70px;
+    line-height: 0.70;
+    font-size: 15px;
+    color: #004d25;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.rekam-jejak h2{
+    font-weight: 740;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.rekam-jejak p{
+    line-height: 1.2;
+    font-size: 18px;
+}
+
+@keyframes fadeUp{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.container{
+    display: flex;
+    flex-direction: row;
+}
+
+
+
+
+/*-------------Laptop 1024px-------------*/
+
+@media (max-width:1024px){
+    .navbar{
+        padding: 30px 30px;
+    }
+
+    .content2{
+        padding: 70px 30px;
+        gap: 30px;
+    }
+
+    .container-ul{
+        padding: 0 40px;
+    }
+
+    .footer{
+        padding: 20px 40px;
+    }
+}
+
+
+/*-------------Tablet 768px-------------*/
+
+@media (max-width:768px){
+
+    .navbar {
+        padding: 18px 20px;
+    }
+
+    .nav-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+  }
+
+  .hamburger {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+    color: #004d25;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 80px;
+    right: -100%; /* awalnya keluar */
+    width: 70%;  /* cuma nutup sebagian */
+    height: 100vh;
+    background: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 10px;
+    align-items: flex-start;
+    gap: 5px;
+    transition: 0.3s ease;
+    z-index: 1000;
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+    .nav-menu a::after {
+    left: 0;
+    transform: none; 
+    }
+    
+    .nav-menu a:hover::after {
+    width: 40%;
+  }
+
+  .nav-menu.active {
+    display: flex;
+    right: 0;
+  }
+
+    .logo-text{
+        font-size: 14px;
+    }
+
+    .content1 img{
+        height: 220px;
+    }
+
+    .content2{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content2-deskripsi h3{
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .content2-image img{
+        max-width: 200px;
+    }
+
+    .container-h2h3 ul{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .row{
+        flex-direction:row;
+    }
+
+    .row-top .card,
+    .row-bottom .card{
+        height: 200px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .experience-section {
+        padding: 60px 40px;
+    }
+
+    .exp-container {
+        max-width: 100%;
+    }
+
+    .exp-right {
+        max-width: 100%;
+        padding: 0px 50px;
+        text-align: center;
+        margin-bottom: 150px;
+    }
+
+    .exp-right h2{
+        font-size: 26px;
+        line-height: 1.3;
+        margin-bottom: 15px;
+    }
+
+    .exp-right p{
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+
+    .exp-list {
+        padding: 0;
+    }
+
+
+
+
+    .inaproc{
+        padding: 40px 20px;
+    }
+
+    .inaproc-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .inaproc-card,
+    .inaproc-card.profil{
+        flex: unset;
+        width: 100%;
+        max-width: 400px;
+    }
+
+
+    .container {
+        flex-direction: column;
+    }
+
+    .contact-hero{
+        height: 45vh;
+        padding: 0 20px;
+    }
+
+    .contact-hero-overlay {
+        max-width: 100%;
+    }
+
+    .contact-hero-overlay h1{
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 14px;
+    }
+
+    .contact-hero-overlay p{
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .contact-options{
+        padding: 50px 20px 70px;
+    }
+
+    .contact-options-header{
+        margin-bottom: 35px;
+    }
+
+    .contact-options-header h1{
+        font-size: 26px;
+        line-height: 1.3;
+        margin-bottom: 12px;
+    }
+
+    .contact-options-header p{
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+
+    .contact-container{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+
+
+    .contact-card{
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+
+        padding: 30px 20px;
+    }
+
+    .contact-icon{
+        width: 60px;
+        height: 60px;
+        margin-bottom: 16px;
+    }
+
+    .contact-card h3{
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .contact-card p{
+        font-size: 14px;
+        line-height: 1.4;
+        margin-bottom: 0;
+    }
+
+    .contact-map{
+        padding: 0 20px 50px;
+    }
+
+    .map-container{
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    }
+
+    .map-container iframe{
+        height: 260px;
+        display: block;
+    }
+}
+
+/*-------------Mobile L 435px-------------*/
+
+@media (max-width:435px){
+
+    .navbar{
+        padding: 20px;
+    }
+
+    .nav-container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .nav-menu{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .content1 img{
+        height: 180px;
+    }
+
+    .content2{
+        padding: 50px 20px;
+    }
+
+    .content2-deskripsi h1{
+        font-size: 24px;
+    }
+
+    .content2-deskripsi h3{
+        font-size: 14px;
+    }
+
+    .content3-h1{
+        font-size: 14px;
+        padding: 15px;
+    }
+
+    .container-h2h3{
+        padding: 30px 20px;
+    }
+
+    .container-h2h3 h3 {
+        font-size: 14px;
+    }
+
+    .content4 {
+        padding: 40px 20px;
+    }
+
+    .content4 h1{
+        font-size: 24px;
+    }
+
+    .hero-overlay {
+        padding: 20px 20px;
+    }
+
+    .hero-content h1{
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+
+    .experience-section {
+        padding: 60px 20px;
+    }
+
+    .exp-container {
+        width: 100%;
+    }
+
+    .exp-right {
+        width: 100%;
+        text-align: center;
+    }
+
+    .exp-right h2{
+        font-size: 22px;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+
+    .exp-right p{
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    .exp-list {
+        padding-left: 0;
+    }
+
+    .exp-list li{
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+
+    .contact-hero{
+    height: 40vh;
+    }
+
+    .contact-hero-overlay h1{
+        font-size: 26px;
+    }
+
+    .contact-hero-overlay p{
+        font-size: 14px;
+    }
+
+    .contact-options-header h1{
+        font-size: 22px;
+    }
+
+    .contact-card{
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        padding: 20px;
+    }
+
+    .contact-icon{
+        width: 36px;
+        height: 36px;
+        margin-bottom: 8px;
+    }
+
+    .contact-card h3{
+        font-size: 13px;
+        margin-bottom: 4px;
+    }
+
+    .contact-card p{
+        font-size: 8px;
+        line-height: 1.2;
+    }
+
+}
+
+/*-------------Mobile M 375px-------------*/
+
+@media (max-width: 375px){
+
+    .content1 img{
+        height: 160px;
+    }
+
+    .content2-deskripsi h1{
+        font-size: 22px;
+    }
+
+    .content2-deskripsi h3{
+        font-size: 13px;
+    }
+
+    .content4 h1{
+        font-size: 22px;
+    }
+
+    .contact-card{
+    max-width: 280px;
+    height: auto;
+    padding: 20px;
+    }
+
+    .contact-icon{
+        width: 40px;
+        height: 40px;
+    }
+
+    .contact-card h3{
+        font-size: 14px;
+    }
+
+    .contact-card p{
+        font-size: 9px;
+    }
+
+    .contact-options-header {
+        padding: 20px 60px;
+    }
+}
+
+/*-------------Mobile S 320px-------------*/
+
+@media (max-width: 320px){
+
+    .nav-menu{
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .logo{
+        width: auto;
+        height: auto;
+        flex-shrink: 0;
+    }
+
+    .logo img{
+        height: 42px;
+        width: auto;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
+    .logo-text{
+        font-size: 12px;
+    }
+
+    .content1 img{
+        height: 140px;
+    }
+
+    .content2{
+        padding: 40px 15px;
+    }
+
+    .content2-deskripsi h1{
+        font-size: 20px;
+    }
+
+    .content2-deskripsi h3{
+        font-size: 12px;
+    }
+
+    .content3-h1 h1{
+        font-size: 20px;
+    }
+
+    .container-ul h2{
+        font-size: 20px;
+    }
+
+     .container-ul h3{
+        font-size: 16px;
+     }
+
+    .row{
+        flex-direction:column;
+    }
+
+    .row-top .card,
+    .row-bottom .card{
+        height: 100px;
+    }
+
+    .content4 h1{
+        font-size: 20px;
+    }
+
+}

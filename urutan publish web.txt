@@ -1,0 +1,142 @@
+Nah, ini baru masuk fase dari “udah jadi” → “siap dipakai orang” 👍
+Aku bantu urutin step yang realistis + urutan yang benar (biar gak lompat-lompat dan buang waktu).
+
+🚀 ROADMAP DARI WEBSITE JADI → PUBLISH
+1. 📱 Rapihin versi mobile (WAJIB sebelum lanjut)
+
+Jangan lompat ke publish dulu.
+
+Fokus:
+
+font jangan kegedean
+padding jangan terlalu lebar (kayak padding: 0 200px itu bahaya di HP 😅)
+grid jadi 1 kolom di mobile
+
+👉 Tambahin:
+
+@media (max-width: 768px) {
+   .content2 {
+       flex-direction: column;
+       padding: 60px 20px;
+   }
+
+   .content2-deskripsi h1 {
+       font-size: 24px;
+   }
+
+   .content2-deskripsi h3 {
+       font-size: 16px;
+   }
+
+   .content1 img {
+       width: 100%;
+       height: auto;
+   }
+}
+2. ⚙️ Tambahin JavaScript (secukupnya dulu)
+
+Kamu gak wajib banyak JS, tapi minimal:
+
+✅ yang berguna:
+navbar toggle (kalau mobile)
+animasi scroll (optional)
+klik interaksi (misalnya card)
+
+Contoh ringan:
+
+// toggle menu mobile
+
+👉 Jangan overkill — website company cukup simple.
+
+3. 🧹 Rapihin struktur project
+
+Biar gak berantakan nanti:
+
+/project
+ ├── index.html
+ ├── experience.html
+ ├── css/
+ │    └── style.css
+ ├── js/
+ │    └── script.js
+ ├── image/
+
+👉 Ini penting banget pas deploy nanti.
+
+4. ⚡ Optimasi (biar gak lemot)
+
+Sering dilupain, padahal penting:
+
+compress gambar (pakai TinyPNG)
+jangan pakai gambar 5MB 😅
+pakai format .webp kalau bisa
+5. 🌐 SEO dasar (biar bisa dicari Google)
+
+Tambahin di <head>:
+
+<meta name="description" content="Penyedia alat training kesehatan terpercaya">
+<title>Duta Citra Medika</title>
+6. 🔒 Test sebelum publish
+
+Cek:
+
+semua link jalan?
+gambar muncul?
+mobile aman?
+tidak ada error di console?
+7. 🚀 Hosting (BIAR BISA DIAKSES ORANG)
+
+Ini bagian penting 👇
+
+🔥 Cara paling gampang (GRATIS):
+1. GitHub Pages
+upload project ke GitHub
+aktifkan Pages
+langsung dapat link
+
+👉 cocok untuk pemula
+
+2. Netlify
+drag & drop folder
+auto deploy
+
+👉 lebih gampang dari GitHub 😄
+
+3. Vercel
+mirip Netlify
+cepat & modern
+8. 🌍 Domain (biar keliatan profesional)
+
+Kalau mau:
+
+beli domain di Niagahoster
+atau GoDaddy
+
+Contoh:
+
+www.dutacitramedika.com
+9. 🔄 Maintenance (sering dilupain)
+
+Setelah live:
+
+update konten
+cek broken link
+tambah fitur
+🎯 URUTAN PALING BENAR (INI YANG KAMU IKUTIN)
+✅ Fix mobile (paling penting)
+✅ Tambah JS secukupnya
+✅ Rapihin struktur file
+✅ Optimasi gambar
+✅ Test semua
+🚀 Deploy (Netlify / GitHub Pages)
+🌍 Pasang domain
+💡 Real talk dikit
+
+Website kamu sekarang:
+👉 sudah masuk 80% selesai
+
+Yang bikin keliatan “profesional atau tidak” itu:
+
+mobile
+animasi halus
+performa
